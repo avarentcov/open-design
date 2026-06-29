@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "product-io-design-system-mqzadh2c",
+  "title": "Product — IO Design System",
+  "version": "0.1.0",
+  "description": "Token-driven, multi-theme fintech UI system. A reusable Open Design package: tokens, typography, components, light + dark kits, previews and provenance — enough to drive a new polished HTML deliverable without re-asking.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
